@@ -1,9 +1,9 @@
 cask "elio" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.5"
-  sha256 arm:   "7551b46e328a98d838f23faf290bfd0455d59cb1e0c77731c85287f55c0652e0",
-         intel: "d38fa56d068f7ea6fdcde3274a62af5e34e2f0d6715d73b9e979566fee4e4548"
+  version "0.3.0"
+  sha256 arm:   "8013c43e51c424b0c80c20e7f477eaefec1aa087d05d7bdb054f9948d6c9517b",
+         intel: "2948560efafd0f8a7db00f0481f9be21cf7a40307ce2a8e3856936fd10f7b204"
 
   url "https://github.com/localtonet/elio/releases/download/v#{version}/elio-osx-#{arch}.zip"
   name "Elio"
