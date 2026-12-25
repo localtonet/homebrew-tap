@@ -1,7 +1,7 @@
 class Localtonet < Formula
   desc "Expose your localhost to the internet securely"
   homepage "https://localtonet.com"
-  version "9.0.0"
+  version "9.2.0"
   license "Proprietary"
 
   url "https://localtonet.com/download/localtonet-osx-64.zip"
